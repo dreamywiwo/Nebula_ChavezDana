@@ -11,20 +11,28 @@ Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css
 @import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Quicksand:wght@300..700&display=swap');
 
 :root{ 
-    --bg-color-dark: #131200;
-    --text-color-dark: #EDF2F4;
-    --links-color-dark: #EFBDEB;
-    --links-color-cover: #8D91C7;
-    --nav-links: #8D3FB1;
-    --highlight-span: #EDF67D;
-    --bg-color: #2d4a72;          
-    --text-color: #ffffff;     
-    --secondary-text: #cccccc;   
-    --highlight: #00aaff;     
-    --button-bg: #000000;
-    --button-cancel-bg: #ffffff;
-    --button-cancel-text: #000000;
-    --border-radius: 5px;
+    --bg-color-dark: #110a1c;          
+    --bg-secondary: #2c1c66;           
+    --text-color-dark: #ccc0cb;        
+    --text-secondary: #9c748c;        
+
+    --accent-primary: #ad6db6;          
+    --accent-light: #ccc0cb;           
+    --highlight-glow: #ad6db6;         
+    
+    --links-color-dark: #ad6db6;      
+    --links-hover: #ccc0cb;           
+    --nav-links: #ad6db6;              
+
+    --button-bg: #ad6db6;              
+    --button-hover: #9c748c;            
+    --button-text: #110a1c;            
+    --button-cancel-bg: #2c1c66;        
+    --button-cancel-text: #ccc0cb;      
+
+    --border-color: #9c748c;           
+    --shadow-color: rgba(173, 109, 182, 0.3); 
+    --border-radius: 8px;
     --font-main: "Quicksand", sans-serif;
 }
 

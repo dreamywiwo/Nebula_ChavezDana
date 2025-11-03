@@ -1,20 +1,21 @@
+<%-- 
+    Document   : tyc
+    Created on : Nov 3, 2025, 11:59:24 AM
+    Author     : Dana Chavez
+--%>
+
+<%@page contentType="text/html" pageEncoding="UTF-8"%>
 <!DOCTYPE html>
 <html>
     <head>
         <title>Terminos y condiciones - Nebula</title>
         <meta charset="UTF-8">
+        <link rel="stylesheet" type="text/css" href="./styles/styles.css">
     </head>
     <body>
-        <nav>
-            <a href="./index.html">
-                <img src="./imagenes/nebula-03.svg" height="80">
-            </a>
-            <ul>
-                <li><a href="./about.html">Nosotros</a></li>
-                <li><a href="./comunidad.html">Comunidad</a></li>
-                <li><a href="./registro.html">Registro</a></li>
-            </ul>  
-        </nav>
+        
+        <%@ include file="/WEB-INF/fragments/navbar.jspf"%>
+        
         <header>
             <h1>Terminos y condiciones</h1>
         </header>       

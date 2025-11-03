@@ -1,3 +1,10 @@
+<%-- 
+    Document   : registro
+    Created on : Nov 3, 2025, 11:58:15 AM
+    Author     : Dana Chavez
+--%>
+
+<%@page contentType="text/html" pageEncoding="UTF-8"%>
 <!DOCTYPE html>
 <html>
     <head>
@@ -5,20 +12,13 @@
             Registrate - Nebula
         </title>
         <meta charset="UTF-8">
-        <link rel="stylesheet" type="text/css" href="./styles/registro.css">
+        <link rel="stylesheet" type="text/css" href="./styles/styles.css">
     </head>
     <body>
-        <nav>
-            <a href="./index.html" class="logo">
-                <img src="./imagenes/nebula-03.svg">
-            </a>
-            <ul>
-                <li><a href="./about.html">Nosotros</a></li>
-                <li><a href="./comunidad.html">Comunidad</a></li>
-                <li><a href="./registro.html">Registro</a></li>
-            </ul>        
-        </nav>
-        <header>
+        
+        <%@ include file="/WEB-INF/fragments/navbar.jspf"%>
+        
+        <header class="header-registro">
             <img src="./imagenes/header2.jpg">
             <h1>Registro de usuarios</h1>
         </header>
@@ -94,17 +94,8 @@
                 </form>
             </section>
         </main>
-        <footer>
-            <div>
-                Siguenos en nuestras redes.
-            </div>
-            <div>
-                <a href="www.instagram.com" target="_blank">Instagram</a>
-                <a href="www.facebook.com" target="_blank">Facebook</a>
-                <a href="www.x.com" target="_blank">X</a>
-            </div>
-            <a href="./tyc.html" target="_blank">Terminos y condiciones</a>
-        </footer>
+        
+        <%@ include file="/WEB-INF/fragments/footer.jspf"%>
 
     </body>
 

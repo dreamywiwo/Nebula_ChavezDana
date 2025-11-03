@@ -1,28 +1,28 @@
+<%-- 
+    Document   : comunidad
+    Created on : Nov 3, 2025, 11:59:39 AM
+    Author     : Dana Chavez
+--%>
+
+<%@page contentType="text/html" pageEncoding="UTF-8"%>
 <!DOCTYPE html>
 <html>
     <head>
         <title>Comunidad - Nebula</title>
         <meta charset="UTF-8">
-        <link rel="stylesheet" type="text/css" href="./styles/comunidad.css">
+        <link rel="stylesheet" type="text/css" href="./styles/styles.css">
     </head>
     <body>
-        <nav>
-            <a href="./index.html" class="logo">
-                <img src="./imagenes/nebula-03.svg">
-            </a>
-            <ul>
-                <li><a href="./about.html">Nosotros</a></li>
-                <li><a href="./comunidad.html">Comunidad</a></li>
-                <li><a href="./registro.html">Registro</a></li>
-            </ul>   
-        </nav>
-        <header>
+        
+        <%@ include file="/WEB-INF/fragments/navbar.jspf"%>
+
+        <header class="header-comunidad">
             <img src="./imagenes/header2.jpg">
             <h1>Una comunidad que crece dia con dia</h1>
         </header>
         <main>
             <section>
-                <h3>Bienvenidos los nuevos usuarios</h3>
+                <h3 class="titulo-comunidad">Bienvenidos los nuevos usuarios</h3>
                 <table style="border: 1px solid green;">
                     <thead>
                         <th></th>
@@ -79,15 +79,8 @@
 
             </section>
         </main>    
-        <footer>
-            <div>
-                Siguenos en nuestras redes.
-            </div>
-            <div>
-                <a href="www.instagram.com" target="_blank">Instagram</a>
-                <a href="www.facebook.com" target="_blank">Facebook</a>
-                <a href="www.x.com" target="_blank">X</a>
-            </div>
-        </footer>    
+        
+            <%@ include file="/WEB-INF/fragments/footer.jspf"%>
+            
     </body>
 </html>
